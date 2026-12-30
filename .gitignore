@@ -1,0 +1,23 @@
+# Godot generated / نواتج Godot
+.godot/
+*.translation
+
+# Export settings with your own signing key — never commit the filled file
+# إعدادات التصدير بمفتاحك — لا ترفع الملف المملوء أبدًا
+export_presets.cfg
+
+# Signing keys / مفاتيح التوقيع
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+
+# Build outputs / نواتج البناء
+*.apk
+*.aab
+*.apks
+out/
+
+# Local raw asset downloads / تنزيلات الأصول الخام المحلية
+assets-src/
